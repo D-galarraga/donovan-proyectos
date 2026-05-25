@@ -1,0 +1,22 @@
+# Videos
+*.mp4
+
+# Imágenes
+*.png
+*.jpg
+*.jpeg
+
+# Documentos personales
+*.pdf
+*.docx
+*.pptx
+*.xlsm
+*.lnk
+*.url
+*.mwb
+
+# Archivos temporales de Office
+~$*
+
+# Archivos de caricaturas/recursos
+DONI CARICATURA_files/
