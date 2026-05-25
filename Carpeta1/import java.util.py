@@ -24,7 +24,7 @@ def binario_a_decimal_signado(binario):
     if binario[0] == '0':
         return int(binario, 2)
     else:
-        # Complemento a 2 negativo
+        # Negativo: invertir bits y sumar 1 para obtener el valor absoluto
         invertido = ''.join('1' if b == '0' else '0' for b in binario)
         valor = int(invertido, 2) + 1
         return -valor
